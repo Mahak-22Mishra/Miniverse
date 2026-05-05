@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <title> Color Changer </title>
+    </head>
+    <style>
+        div{
+            width: 100px;
+            height: 100px;
+            margin: 10px;
+            padding: 10px;
+            text-align: center;
+            border: 2px solid black;
+        }
+    </style>
+
+    <body>
+        <h1>  Project 1 </h1>
+        
+        <div id = "d1" style = "background-color: red;">
+            Red
+        </div>
+
+        <div id = "d2" style = "background-color: green;">
+            Green
+        </div>
+
+        <div id = "d3" style = "background-color: blue;">
+            Blue
+        </div>
+
+        <div id = "d4"  style = "background-color: yellow;">
+            Yellow
+        </div>
+
+        <div id = "d5" style = "background-color: orange;">
+            Orange
+        </div>
+
+        <div id = "d6" style = "background-color: pink;">
+            Pink
+        </div>
+
+        <script>
+            let d1 = document.getElementById("d1");
+            let d2 = document.getElementById("d2");
+            let d3 = document.getElementById("d3");
+            let d4 = document.getElementById("d4");
+            let d5 = document.getElementById("d5");
+            let d6 = document.getElementById("d6");
+            
+            d1.addEventListener("click",function(){
+                document.body.style.backgroundColor = "red";
+            })
+
+            d2.addEventListener("click",function(){
+                document.body.style.backgroundColor = "green";
+            })
+
+            d3.addEventListener("click",function(){
+                document.body.style.backgroundColor = "blue";
+            })
+
+            d4.addEventListener("click",function(){
+                document.body.style.backgroundColor = "yellow";
+
+            })
+
+            d5.addEventListener("click",function(){
+                document.body.style.backgroundColor = "orange";
+            })
+
+            d6.addEventListener("click",function(){
+                document.body.style.backgroundColor = "pink";
+            })
+        </script>
+    </body>
+</html>

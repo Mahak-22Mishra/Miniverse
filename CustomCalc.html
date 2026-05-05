@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> CustomCalc </title>
+
+        <style>
+            .box{
+                width : 80px;
+                height : 20px;
+                border : 2px solid black;
+                background-color : lightblue;
+                margin : 20px;
+                padding : 10px;
+            }
+            .b{
+                width : 20px;
+                height : 10px;
+                border : 1px solid black;
+                background-color :aquamarine;
+                margin : 10px;
+                padding : 5px;
+                border-radius : 10px;
+            }
+            #result{
+                width : 80px;
+                height : 20px;
+                border : 2px solid black;
+                background-color :greenyellow;
+                margin : 70px;
+                padding : 10px;
+                border-radius : 10px;
+            }
+            #container{
+                width : 500px;
+                height : 650px;
+                border : 2px solid black;
+                background-color: beige;
+                border-radius: 20px;
+                margin-left: 450px;
+                padding : 10px;
+                display : flex;
+                flex-direction : column;
+                align-items : center;
+                justify-content : center;
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <div id = "container">
+        <input type = "number" id = "n1"  class = "box">
+        <input type = "number" id = "n2" class = "box">
+        <p id = "result"> </p>
+
+        <button id = "btn" class = "b" onclick = "Add()" > ADD </button>
+        <button id = "btn2" class = "b"onclick = "Sub()"> Subtract </button>
+        <button id = "btn3" class = "b" onclick = "Multi()"> Multiply </button>
+        <button id = "btn4" class = "b" onclick = "Divide()"> Divide </button>
+        <button id = "btn5" class = "b" onclick = "Mod()"> Modulus </button>
+        <button id = "btn6" class = "b" onclick = "Exp()"> Exponent </button>
+
+        </div>
+
+        <script src = "customCalc.js"> </script>
+    </body>
+</html>

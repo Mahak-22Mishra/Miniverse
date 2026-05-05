@@ -1,0 +1,33 @@
+body{
+    font-family : 'Courier New', Courier, monospace;
+    background-color: #f0f0f0;
+    display : flex;
+    justify-content: center;
+    align-items: center;
+    margin:0;
+}
+.Container{
+    text-align:center;
+    padding:30px;
+}
+form{
+    margin-bottom:10px;
+}
+input{
+    padding:10px;
+    border-radius:6px;
+}
+button{
+    padding:10px;
+    border:none;
+    background-color:aquamarine;
+    cursor:pointer;
+}
+#Winfo{
+    margin-top:20px;
+    padding:10px;
+    border-radius:6px;
+    background-color: #1c1717;
+    color: red ;
+    box-shadow: 0 5px 6px blue ;
+}
